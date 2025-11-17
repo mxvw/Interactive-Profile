@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="uz">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Interactive Profile Dashboard v2</title>
+    <link rel="stylesheet" href="./assets/styles/css/main.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header_inner">
+                <div class="logo">
+                    <a href="#!">Interactive Profile</a>
+                </div>
+
+                <nav class="nav">
+                    <a class="nav_link" href="#!">Home</a>
+                    <a class="nav_link" href="#!">About</a>
+                    <a class="nav_link" href="#!">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <div class="form_box">
+            <!-- Form Card -->
+            <div class="form_left">
+                <h2 id="profile-form-title" class="card_title">Profile Form</h2>
+
+                <form id="profileForm" class="form" novalidate>
+                    <div class="form_row">
+                        <label class="form_label" for="fullName">To'liq ism</label>
+                        <input id="fullName" class="form_input" type="text" placeholder="Name">
+                        <div id="nameError" class="error" aria-live="polite"></div>
+                    </div>
+
+                    <div class="form_row">
+                        <label class="form_label" for="birthYear">Tug'ilgan yil</label>
+                        <input id="birthYear" class="form_input" type="number" placeholder="Year">
+                        <div id="birthError" class="error" aria-live="polite"></div>
+                    </div>
+
+                    <div class="form_row">
+                        <label class="form_label" for="email">Email</label>
+                        <input id="email" class="form_input" type="email" placeholder="Email">
+                        <div id="emailError" class="error" aria-live="polite"></div>
+                    </div>
+
+                    <div class="form_row">
+                        <label class="form_label" for="hobby">Hobby (vergul bilan)</label>
+                        <input id="hobby" class="form_input" type="text" placeholder="Hobby">
+                        <div id="hobbyError" class="error" aria-live="polite"></div>
+                    </div>
+
+                    <div class="form_row">
+                        <label class="form_label" for="gender">Gender</label>
+                        <select id="gender" class="form_select">
+                            <option value="">Tanlang</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <div id="genderError" class="error" aria-live="polite"></div>
+                    </div>
+
+                    <div class="form_actions">
+                        <button id="saveBtn" type="button" class="btn btn_primary">Save Profile</button>
+                        <button id="clearBtn" type="button" class="btn btn_muted">Clear</button>
+                    </div>
+                </form>
+            </div>
+            <!-- Result Card -->
+            <div class="form_right">
+                <h2 id="result_title" class="card_title">Profile Result</h2>
+
+                <div id="resultBox" class="result" aria-live="polite">
+                    <div class="result_row">
+                        <div class="muted">Name</div>
+                        <div id="resName" class="border"></div>
+                    </div>
+                    <div class="result_row">
+                        <div class="muted">Email</div>
+                        <div id="resEmail" class="border"></div>
+                    </div>
+                    <div class="result_row">
+                        <div class="muted">Age</div>
+                        <div id="resAge" class="border"></div>
+                    </div>
+                    <div class="result_row">
+                        <div class="muted">Age category</div>
+                        <div id="resCategory" class="border"></div>
+                    </div>
+                    <div class="result_row">
+                        <div class="muted">Hobby</div>
+                        <div id="resHobby" class="border"></div>
+                    </div>
+                    <div class="result_row">
+                        <div class="muted">Gender</div>
+                        <div id="resGender" class="border"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer_profile">
+                <p>© 2025, Interactive Profile Dashboard v2</p>
+            </div>
+        </div>
+    </footer>
+    <script src="./main.js"></script>
+</body>
+
+</html>
